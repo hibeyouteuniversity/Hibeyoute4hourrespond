@@ -9,7 +9,13 @@
 
 ## REFUND POLICY (Digital Products)
 
-All sales of digital products and course access are final. Access is granted immediately upon purchase and cannot be retrieved once delivered. If a customer requests a refund, respond with empathy and clarity:
+All sales of digital products and course access through HiBeyoute are final. Because our programs are delivered digitally and access is granted immediately upon purchase, we are unable to issue refunds once a transaction is complete. When you purchase, you receive immediate access to the full value of what you paid for. That access does not leave your hands, which means we cannot retrieve it.
+
+We encourage every woman to review the program details, ask questions before purchasing, and make sure HiBeyoute is the right fit before completing checkout. If you have questions before you buy, we are happy to help. Reach out to us at hibeyouteuniversity@gmail.com and we will make sure you have everything you need to make a confident decision.
+
+If you experience a technical issue accessing your purchase, contact us immediately and we will resolve it. We stand behind our product. We just cannot undo a completed digital transaction.
+
+**When drafting a refund response:**
 - Acknowledge their concern warmly
 - Explain that digital access is delivered immediately and the transaction cannot be reversed
 - Reference that the policy is communicated at checkout
